@@ -6,10 +6,21 @@ Registers an Associate and stores it within the system
 https://yummers-rest/associates/list
 
 ## Resource Information
-
+* **Server:** Apache-Coyote/1.1
+* **X-Application-Context:** application
+* **requestURL:** "/associates/register"
 * **Response Formats:** JSON
-* **HTTP Headers:** "resourceURL" = "/associates/list"
-* **HTTP Status Code:** 200 - OK
+* **HTTP:** HTTP/1.1 201 Created
 
 ## Sample Request
 
+>{
+"associateId":"TT002233",
+"firstName":"Testo",
+"lastName":"Testington"
+}
+
+## Sample Response
+> {"associateId":"TT002233","firstName":"Testo","lastName":"Testington","email":"Testo.Testington@null"}
+
+## 
