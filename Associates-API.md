@@ -1,3 +1,3 @@
-h1. GET associates/list
+# GET associates/list
 
-Returns a collection of all the [Associate](/wiki/Associate) objects within the system
+Returns a collection of all the [Associate](//github.com/AnEmortalKid/yummers/wiki/Associate objects within the system
