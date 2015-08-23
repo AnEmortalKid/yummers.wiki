@@ -1,9 +1,10 @@
 # POST associates/register
 Registers an Associate and stores it within the system, if an Associate already exists with the desired ID, an error (418) will be returned.
 
-## Resource URL
+**Requires Authentication:** NO
 
-https://yummers-rest/associates/list
+## Resource URL
+https://yummers-rest/associates/register
 
 ## Resource Information Success
 * **Server:** Apache-Coyote/1.1
@@ -21,7 +22,6 @@ https://yummers-rest/associates/list
 * **HTTP:** HTTP/1.1 418 I_AM_A_TEAPOT
 
 ## Sample Request
-
 >{
 "associateId":"TT002233",
 "firstName":"Testo",
