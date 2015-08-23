@@ -7,3 +7,4 @@ An Associate represents a person that can participate in the food friday events.
 * **associateId:** a unique identifier for the Associate
 * **firstName:** the First Name for the Associate
 * **lastName:** the Last Name for the Associate
+* **email:** the Associate's email
