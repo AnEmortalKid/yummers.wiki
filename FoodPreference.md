@@ -6,4 +6,4 @@ A FoodPreference represents a choice of either BREAKFAST or SNACK that an associ
 
 * **id:** the unique identifier for the FoodPreference
 * **Associate:** a link to the Associate for which the preference is for
-* **preferenceType:** the [FoodPreferenceType]() for the associate
+* **preferenceType:** the [FoodPreferenceType](//github.com/AnEmortalKid/yummers/wiki/FoodPreferenceType) for the associate
