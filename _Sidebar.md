@@ -1,5 +1,6 @@
 # Associates
-* [[list|/associates/list]]
+* **[[Associate|Associate]]**
+* [[list|associates-list]]
 
 # FoodPreferences
 *
