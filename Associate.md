@@ -8,3 +8,7 @@ An Associate represents a person that can participate in the food friday events.
 * **firstName:** the First Name for the Associate
 * **lastName:** the Last Name for the Associate
 * **email:** the Associate's email
+
+## Creation
+
+To create an associate, use the [[associates/register|associates-register]] api method.
