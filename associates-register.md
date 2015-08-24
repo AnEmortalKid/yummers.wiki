@@ -22,11 +22,15 @@ https://yummers-rest/associates/register
 * **HTTP:** HTTP/1.1 418 I_AM_A_TEAPOT
 
 ## Sample Request
->{
-"associateId":"TT002233",
-"firstName":"Testo",
-"lastName":"Testington"
-}
-
+    {
+    "associateId":"TT002233",
+    "firstName":"Testo",
+    "lastName":"Testington"
+    }
 ## Sample Response
-> {"associateId":"TT002233","firstName":"Testo","lastName":"Testington","email":"Testo.Testington@domain.com"}
+    {
+    "associateId":"TT002233",
+    "firstName":"Testo",
+    "lastName":"Testington",
+    "email":"Testo.Testington@domain.com"
+    }
