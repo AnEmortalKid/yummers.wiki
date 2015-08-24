@@ -1,5 +1,6 @@
 # Associates
 * **[[Associate|Associate]]**
+* **[[Associates API|associates-api]]**
  * [[list|associates-list]]
  * [[preferences|associates-preferences]]
  * [[register|associates-register]]
