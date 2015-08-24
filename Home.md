@@ -10,6 +10,6 @@ The following are the parent API pages for the different Resources contained wit
 * [[Associates|associates-api]]
 * [[FoodPreferences|foodpreferences-api]]
 * [[Sendables/Postman|postman-api]]
-* [[Rotation|rotations-api]
+* [[Rotation|rotations-api]]
 * [[Banned|banned-api]]
 * [[FoodEvents|foodevents-api]]
