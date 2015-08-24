@@ -10,5 +10,7 @@ An Associate represents a person that can participate in the food friday events.
 * **email:** the Associate's email
 
 ## Creation
+To create an associate, use the [[associates/register|associates-register]] API method.
 
-To create an associate, use the [[associates/register|associates-register]] api method.
+## Deletion
+To remove an associate, use the [[associates/{id}/unregister|associates-%7Bid%7D-unregister]] API method.
