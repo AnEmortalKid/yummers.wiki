@@ -1,7 +1,11 @@
 # Overview
 
-This wiki contains the API for the yummers-rest project
+Yummers contains the following projects:
+* yummers-rest
+ * a rest api for a personal project involving scheduling food events
 
-## API Links
+## Yummers-rest
+
+The following are the parent API pages for the different Resources contained within Yummers-Rest
 * [[Associates|associates-api]]
 * [[FoodPreferences|foodpreferences-api]]
