@@ -1,5 +1,4 @@
 # POST associates/{id}/unregister
-
 Unregisters the given Associate from the system.
 
 **Requires Authentication:** NO
