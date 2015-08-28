@@ -7,15 +7,15 @@ Sets the desired preference from [FoodPreference](//github.com/AnEmortalKid/yumm
 ## Resource URL
 https://yummers-rest/associates/register
 
+## Request Parameters
+* **id:** _Required_ the identifier for the associate whos preference should be updated
+
 ## Resource Information
 * **Server:** Apache-Coyote/1.1
 * **X-Application-Context:** application
 * **requestURL:** "/associates/{ID}/setPreference"
 * **Response Formats:** JSON
 * **HTTP:** HTTP/1.1 200 OK
-
-## Request Parameters
-* **id:** _Required_ the identifier for the associate whos preference should be updated
 
 ## Sample Request
     {"foodPreference":"BREAKFAST"}
