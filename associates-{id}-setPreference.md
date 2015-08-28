@@ -2,6 +2,8 @@
 
 Sets the desired preference from [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) for the associate with the given ID
 
+**ROLE ACCESS LEVEL:** ROLE_ADMIN
+
 ## Resource URL
 https://yummers-rest/associates/register
 
