@@ -2,7 +2,7 @@
 
 Registers an Associate with a FoodPreference within the system. If an Associate already exists with a preference, then an error (418) will be returned.
 
-**Requires Authentication:** NO
+**ROLE ACCESS LEVEL:** ROLE_ADMIN
 
 ## Resource URL
 https://yummers-rest/associates/registerWithPreference
