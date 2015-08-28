@@ -1,7 +1,7 @@
 # POST associates/register
 Registers an Associate and stores it within the system, if an Associate already exists with the desired ID, an error (418) will be returned.
 
-**Requires Authentication:** NO
+**ROLE ACCESS LEVEL:** ROLE_ADMIN
 
 ## Resource URL
 https://yummers-rest/associates/register
