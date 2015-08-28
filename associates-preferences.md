@@ -2,6 +2,8 @@
 
 Returns a collection of all the [FoodPreference]()
 
+**ROLE ACCESS LEVEL:** ROLE_BASIC
+
 ## Resouce URL
 https://yummers-rest/associates/preferences
 
