@@ -2,6 +2,8 @@
 
 Returns a collection of all the [Associate](//github.com/AnEmortalKid/yummers/wiki/Associate) objects within the system
 
+**ROLE ACCESS LEVEL:** ROLE_BASIC
+
 ## Resource URL
 https://yummers-rest/associates/list
 
