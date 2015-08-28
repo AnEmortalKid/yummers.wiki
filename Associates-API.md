@@ -8,4 +8,5 @@ The following are the REST urls for the Associates API
 * POST [[associates/registerWithPreference]]
 * POST [[associates/registerMultiple]]
 * POST [[associates/{id}/setPreference]]
+* POST [[associates/{id}/unregister]]
 
