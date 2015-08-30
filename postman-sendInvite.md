@@ -16,7 +16,7 @@ https://yummers-rest/postman/sendInvite
 
 ## Sample Request
 	{
-		"recipientEmails" : ["testReceive1@someEmail.com", "testReceive2@someEmail.com"],
+		"recipients" : ["testReceive1@someEmail.com", "testReceive2@someEmail.com"],
 		"subject":"This is the subject of the meeting",
 		"eventData": {
 				"mailTo":"postman@yummers-rest.com",
