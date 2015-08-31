@@ -9,7 +9,7 @@ Yummers contains the following projects:
 The following are the parent API pages for the different Resources contained within Yummers-Rest
 * [[Associates|associates-api]]
 * [[FoodPreferences|foodpreferences-api]]
-* [[Sendables/Postman|postman-api]]
+* [[Postman|postman-api]]
 * [[Rotation|rotations-api]]
 * [[Banned|banned-api]]
 * [[FoodEvents|foodevents-api]]
