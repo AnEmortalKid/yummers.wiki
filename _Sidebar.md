@@ -1,5 +1,5 @@
 # Overview
-* **[Menu|https://github.com/AnEmortalKid/yummers/wiki]]
+* **[Menu|https://github.com/AnEmortalKid/yummers/wiki]]**
 # Associates
 * **[[Associate|Associate]]**
 * **[[Associates API|associates-api]]**
