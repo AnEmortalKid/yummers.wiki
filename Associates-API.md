@@ -1,4 +1,5 @@
 # Associates
+Associates represents the collection of [Associate](https://github.com/AnEmortalKid/yummers/wiki/Associate).
 
 The following are the REST urls for the Associates API
 
