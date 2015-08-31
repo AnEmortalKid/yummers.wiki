@@ -1,5 +1,5 @@
 # Overview
-* **[Menu|https://github.com/AnEmortalKid/yummers/wiki]]**
+* **[Menu](https://github.com/AnEmortalKid/yummers/wiki)**
 # Associates
 * **[[Associate|Associate]]**
 * **[[Associates API|associates-api]]**
@@ -14,8 +14,8 @@
 *
 
 # Postman
-* **[[Postman API|postman-api]]
- * **[sendEmail|postman-sendEmail]]
- * **[sendInvite|postman-sendInvite]]
-* **[[EmailData|EmailData]]
-* **[[CalendarInviteData|CalendarInviteData]]
+* **[[Postman API|postman-api]]**
+ * **[sendEmail|postman-sendEmail]]**
+ * **[sendInvite|postman-sendInvite]]**
+* **[[EmailData|EmailData]]**
+* **[[CalendarInviteData|CalendarInviteData]]**
