@@ -1,6 +1,8 @@
 # POST Register
 Registers a new account with the service
 
+**ROLE ACCESS LEVEL:** ROLE_ADMIN
+
 ## Resource URL
 http://yummers-rest/accounts/register
 
