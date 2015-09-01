@@ -1,6 +1,6 @@
 # GET foodPreferences/list
 
-Returns a collection of all the [Associate](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) objects within the system
+Returns a collection of all the [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) objects within the system
 
 **ROLE ACCESS LEVEL:** ROLE_BASIC
 
@@ -16,7 +16,7 @@ https://yummers-rest/foodPreferences/list
 
 ## Sample Response
     [
-     {
+      {
       "id" : "55da11ae0237812e7d313ab1",
       "associate" : {
         "associateId" : "TT001122",
@@ -25,8 +25,8 @@ https://yummers-rest/foodPreferences/list
         "email" : "Testington.Testpor@someDomain.com"
       },
       "preferenceType" : "BREAKFAST"
-    }, 
-    {
+     }, 
+     {
       "id" : "55da11ae0237812e7d313ab2",
       "associate" : {
         "associateId" : "SU002211",
@@ -35,5 +35,5 @@ https://yummers-rest/foodPreferences/list
         "email" : "Sampling.Usendo@someDomain.com"
       },
       "preferenceType" : "SNACK"
-    } 
+     } 
     ]
