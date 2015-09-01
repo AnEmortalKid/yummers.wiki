@@ -7,6 +7,7 @@ Yummers contains the following projects:
 ## Yummers-rest
 
 The following are the parent API pages for the different Resources contained within Yummers-Rest
+* [[Accounts|accounts-api]]
 * [[Associates|associates-api]]
 * [[FoodPreferences|foodpreferences-api]]
 * [[Postman|postman-api]]
