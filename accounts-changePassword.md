@@ -1,6 +1,8 @@
 # POST Change Password
 Changes the password for the given user. The user that calls this method must be the authenticated user. An error will be returned if the old password was invalid, the user that requested the password change was not the same user as the one sent in the request
 
+**ROLE ACCESS LEVEL:** ROLE_BASIC
+
 ## Resource URL
 http://yummers-rest/accounts/changePassword
 
