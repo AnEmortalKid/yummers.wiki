@@ -2,7 +2,7 @@
 * **[Menu](https://github.com/AnEmortalKid/yummers/wiki)**
 
 # Test Setup
-* **[[Instructions for Setting up local test server]]
+* **[[Instructions for Setting up local test server]]**
 
 # Accounts
 * **[[Accounts API|accounts-api]]
