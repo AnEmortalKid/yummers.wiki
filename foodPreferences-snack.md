@@ -1,6 +1,6 @@
 # GET foodPreferences/snack
 
-Returns a collection of all the [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) objects with the SNACK preference
+Returns a collection of all the [Associate](//github.com/AnEmortalKid/yummers/wiki/Associate) objects with the a [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) with SNACK as its preference type.
 
 **ROLE ACCESS LEVEL:** ROLE_BASIC
 
@@ -15,25 +15,16 @@ https://yummers-rest/foodPreferences/snack
 * **HTTP:** HTTP/1.1 302 FOUND
 
 ## Sample Response
-    [
-      {
-      "id" : "55da11ae0237812e7d313ab1",
-      "associate" : {
-        "associateId" : "TT001122",
-        "firstName" : "Testington",
-        "lastName" : "Testpor",
-        "email" : "Testington.Testpor@someDomain.com"
-      },
-      "preferenceType" : "SNACK"
-     }, 
-     {
-      "id" : "55da11ae0237812e7d313ab2",
-      "associate" : {
-        "associateId" : "SU002211",
-        "firstName" : "Samplingo",
-        "lastName" : "Usendo",
-        "email" : "Sampling.Usendo@someDomain.com"
-      },
-      "preferenceType" : "SNACK"
-     } 
-    ]
+	[ 
+	{
+	  "associateId" : "TT001122",
+		"firstName" : "Testington",
+		"lastName" : "Testpor",
+		"email" : "Testington.Testpor@someDomain.com"
+	}, {
+	  "associateId" : "SU002211",
+		"firstName" : "Samplingo",
+		"lastName" : "Usendo",
+		"email" : "Sampling.Usendo@someDomain.com"
+	}, 
+	]
