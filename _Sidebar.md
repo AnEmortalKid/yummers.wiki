@@ -5,7 +5,7 @@
 * **[[Instructions for Setting up local test server]]**
 
 # Accounts
-* **[[Accounts API|accounts-api]]
+* **[[Accounts API|accounts-api]]**
  * [[changePassword|accounts-changePassword]]
  * [[register|accounts-register]]
 
@@ -21,9 +21,9 @@
 
 # FoodPreferences
 * **[[FoodPreference|FoodPreference]]**
+* [[breakfast|foodPreferences-breakfast]]
 * [[list|foodPreferences-list]]
 * [[missing|foodPreferences-missing]]
-* [[breakfast|foodPreferences-breakfast]]
 * [[snack|foodPreferences-snack]]
 
 # FoodEvents
@@ -45,6 +45,6 @@
 # Postman
 * **[[Postman API|postman-api]]**
  * [[sendEmail|postman-sendEmail]]
+  * **[[EmailData|EmailData]]**
  * [[sendInvite|postman-sendInvite]]
-* **[[EmailData|EmailData]]**
-* **[[CalendarInviteData|CalendarInviteData]]**
+  * **[[CalendarInviteData|CalendarInviteData]]*
