@@ -1,6 +1,6 @@
 # GET foodPreferences/breakfast
 
-Returns a collection of all the [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) objects with the BREAKFAST preference
+Returns a collection of all the [Associate](//github.com/AnEmortalKid/yummers/wiki/Associate) objects with the a [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) with BREAKFAST as its preference type.
 
 **ROLE ACCESS LEVEL:** ROLE_BASIC
 
