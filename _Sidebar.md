@@ -1,6 +1,9 @@
 # Overview
 * **[Menu](https://github.com/AnEmortalKid/yummers/wiki)**
 
+# Test Setup
+* **[[Instructions for Setting up local test server]]
+
 # Accounts
 * **[[Accounts API|accounts-api]]
  * [[changePassword|accounts-changePassword]]
@@ -17,11 +20,31 @@
  * [[{id}/setPreference|associates/{id}/setPreference]]
 
 # FoodPreferences
-*
+* **[[FoodPreference|FoodPreference]]**
+* [[list|foodPreferences-list]]
+* [[missing|foodPreferences-missing]]
+* [[breakfast|foodPreferences-breakfast]]
+* [[snack|foodPreferences-snack]]
+
+# FoodEvents
+* **[[FoodEvent|FoodEvent]]**
+* [[listActive|foodEvents-listActive]]
+* [[upcoming|foodEvents-upcoming]]
+
+# BannedDates
+* **[[BannedDate|BannedDate]]**
+* [[banDate|bannedDate-banDate]]
+* [[checkDate|banedDate-checkDate]]
+* [[list|bannedDate-list]]
+
+# Rotations
+* **[[Rotation|Rotation]]**
+* [[current|rotation-current]]
+* [[past|rotation-past]]
 
 # Postman
 * **[[Postman API|postman-api]]**
- * **[[sendEmail|postman-sendEmail]]**
- * **[[sendInvite|postman-sendInvite]]**
+ * [[sendEmail|postman-sendEmail]]
+ * [[sendInvite|postman-sendInvite]]
 * **[[EmailData|EmailData]]**
 * **[[CalendarInviteData|CalendarInviteData]]**
