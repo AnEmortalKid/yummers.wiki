@@ -45,6 +45,6 @@
 # Postman
 * **[[Postman API|postman-api]]**
  * [[sendEmail|postman-sendEmail]]
-  * **[[EmailData|EmailData]]**
+   * **[[EmailData|EmailData]]**
  * [[sendInvite|postman-sendInvite]]
-  * **[[CalendarInviteData|CalendarInviteData]]*
+   * **[[CalendarInviteData|CalendarInviteData]]**
