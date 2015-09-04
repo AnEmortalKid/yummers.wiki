@@ -10,7 +10,7 @@ https://yummers-rest/rotations/past
 ## Resource Information
 * **Server:** Apache-Coyote/1.1
 * **X-Application-Context:** application
-* **requestURL:** "/rotations/past"
+* **requestURL:** "/foodEvents/listActive"
 * **Response Formats:** JSON
 * **HTTP:** HTTP/1.1 200 OK
 
