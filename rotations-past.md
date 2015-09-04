@@ -15,7 +15,7 @@ https://yummers-rest/rotations/past
 * **HTTP:** HTTP/1.1 200 OK
 
 ## Sample Response
-	    [
+    [
 	 {
       "id" : "55da11ae0237812e7d313ac1",
       "breakfastAssociates" : [ "1", "2", "3", "4", "5", "6", "7", "8" ],
