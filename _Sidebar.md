@@ -37,10 +37,10 @@
 * [[checkDate|banedDate-checkDate]]
 * [[list|bannedDate-list]]
 
-# Rotations
+# Rotations API
 * **[[Rotation|Rotation]]**
-* [[current|rotation-current]]
-* [[past|rotation-past]]
+ * [[current|rotations-current]]
+ * [[past|rotations-past]]
 
 # Postman
 * **[[Postman API|postman-api]]**
