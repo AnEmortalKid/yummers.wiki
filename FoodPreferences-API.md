@@ -1,5 +1,7 @@
 # FoodPreferences
 
+Represents a collection of [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference)
+
 The following are the methods of the FoodPreferences API
 
 * **GET** [[foodPreferences/snack]]
