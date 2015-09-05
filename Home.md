@@ -12,5 +12,5 @@ The following are the parent API pages for the different Resources contained wit
 * [[FoodPreferences|foodpreferences-api]]
 * [[Postman|postman-api]]
 * [[Rotation|rotations-api]]
-* [[BannedDates|bannedDate-api]]
+* [[BannedDates|bannedDates-api]]
 * [[FoodEvents|foodevents-api]]
