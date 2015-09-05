@@ -54,24 +54,24 @@
 - Run the service the same way you would prior to changing the source
 - You should see output like the following
 
-    Simulation$1      : Unauthenticating < user=baman >
-    2015-09-05 12:00:26.106  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation$1      : Authenticating < user=baman >
-    2015-09-05 12:00:26.107  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation        : Checking simulation state
-    2015-09-05 12:00:26.107  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation        : Current Date is 10/09/2015
-    2015-09-05 12:00:26.114  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation$1      : Unauthenticating < user=baman >
-    2015-09-05 12:00:28.106  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation$1      : Authenticating < user=baman >
-    2015-09-05 12:00:28.106  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation        : Checking simulation state
-    2015-09-05 12:00:28.107  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation        : Current Date is 11/09/2015
-    2015-09-05 12:00:28.108  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
-    Simulation        : It is FRIDAY
-    Scheduled event with breakfast=[1, 2], and snack=[9, 10]
+>    Simulation$1      : Unauthenticating < user=baman >
+>    2015-09-05 12:00:26.106  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation$1      : Authenticating < user=baman >
+>    2015-09-05 12:00:26.107  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation        : Checking simulation state
+>    2015-09-05 12:00:26.107  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation        : Current Date is 10/09/2015
+>    2015-09-05 12:00:26.114  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation$1      : Unauthenticating < user=baman >
+>    2015-09-05 12:00:28.106  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation$1      : Authenticating < user=baman >
+>    2015-09-05 12:00:28.106  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation        : Checking simulation state
+>    2015-09-05 12:00:28.107  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation        : Current Date is 11/09/2015
+>    2015-09-05 12:00:28.108  INFO 7632 --- [pool-5-thread-1] c.a.yummers.ex
+>    Simulation        : It is FRIDAY
+>    Scheduled event with breakfast=[1, 2], and snack=[9, 10]
 
 - The simulation performs the following operations:
  - It adds the following dates as banned dates:
