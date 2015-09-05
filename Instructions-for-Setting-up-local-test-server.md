@@ -32,7 +32,7 @@
 - Check that there are some collections by using **db.getCollectionNames()**, you should at least see system.indexes
 
 ## Setup Yummers-rest
-- Checkout the most-stable version from master or any of the other branches
+- Checkout the most-stable version from master or any of the other tag branches (currently only Master at 0.9)
 - Run mvn package
  - this will create a yummers-rest jar within your target folder
 - navigate to that folder in the command line
