@@ -34,7 +34,7 @@
 # BannedDates
 * **[[BannedDate|BannedDate]]**
 * [[banDate|bannedDates-banDate]]
-* [[checkDate|banedDates-checkDate]]
+* [[checkDate|bannedDates-checkDate]]
 * [[list|bannedDates-list]]
 
 # Rotations API
