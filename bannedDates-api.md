@@ -3,4 +3,4 @@ Controls the [BannedDates](//github.com/AnEmortalKid/yummers/wiki/BannedDate)wit
 
 * **POST** [[bannedDates/banDate]]
 * **POST** [[bannedDates/checkDate]]
-* **LIST** [[bannedDates/list]]
+* **GET** [[bannedDates/list]]
