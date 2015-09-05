@@ -83,6 +83,7 @@
 >    Scheduled event with breakfast=[1, 2], and snack=[9, 10]
 
 - The simulation performs the following operations:
+ - **NOTE:** the simulation clears out all the data
  - It adds the following dates as banned dates:
   - 18/9/2015, 24/12/2015, 25/12/2015, 30/12/2015, 31/12/2015, 01/01/2016
  - It creates 16 associates with the form id=#, firstName=#-fn, lastName=#-ln
