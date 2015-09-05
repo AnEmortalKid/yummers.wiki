@@ -11,6 +11,15 @@
 >     storage:
 >      dbPath: <path-to-data/db>
 
+
+- **Sample File** 
+
+>     systemLog:
+>      destination: file
+>      path: j:\data\log\mongod.log
+>     storage:
+>      dbPath: j:\data\db
+
 - Start the MongoDB server with the command, **make sure MongoDB/mongod.cfg points to the location of your mongod.cfg file** (however you set that up)
 
 >    mongod.exe --config MongoDB/mongod.cfg
