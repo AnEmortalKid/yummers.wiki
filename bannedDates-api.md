@@ -1,6 +1,6 @@
 # Overview
 Controls the Banned Dates within the system
 
-* **POST** [[bannedDates/banDate]]
-* **POST** [[bannedDates/checkDate]]
-* **LIST** [[bannedDates/list]]
+* **POST** [[BannedDates/banDate]]
+* **POST** [[BannedDates/checkDate]]
+* **LIST** [[BannedDates/list]]
