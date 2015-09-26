@@ -1,6 +1,6 @@
 # GET foodPreferences/list
 
-Returns a collection of all the [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) objects within the system
+Returns a collection of all the [FoodPreference](//github.com/AnEmortalKid/yummers/wiki/FoodPreference) objects within the system. This, in conjunction with [[foodPreferences-missing]] will return the list of all Associates, some with preference and some without it.
 
 **ROLE ACCESS LEVEL:** ROLE_BASIC
 
