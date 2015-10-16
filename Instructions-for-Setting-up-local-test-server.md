@@ -2,6 +2,7 @@
 
 ## Setup MongoDB
 - Install [MongoDB](https://www.mongodb.org/)
+ - On windows, this link is useful: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/
  - Before starting the MongoDB server, create the data directory (create a db sub directory for the database)
  - Create a MongoDB config file (mongod.cfg) with the following information:
 
